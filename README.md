@@ -3,7 +3,7 @@
 Machine learning dan deep learning untuk keputusan retensi bisnis.
 UAS 21S4104 Sains Data dan Pembelajaran Mesin, S-1 Manajemen Rekayasa, TA 2026/2027.
 
-**Nama:** [isi] | **NIM:** [isi] | **Kelas:** [isi] | **Jalur:** Digital/Jasa
+**Nama:** [Bram Saut T.P. Siregar] | **NIM:** [21S23032] | **Kelas:** [MR2] | **Jalur:** [Manufaktur]
 
 ## Data
 [IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d): 7.043 pelanggan, 21 kolom.
