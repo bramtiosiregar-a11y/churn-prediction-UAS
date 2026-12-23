@@ -1,0 +1,5 @@
+keputusan,jumlah,rata_prob,churn_aktual
+1. Hubungi oleh tim retensi (prioritas),459,0.4775669,0.49673202614379086
+2. Tawarkan kontrak tahunan berdiskon,273,0.37847635,0.38461538461538464
+3. Pertahankan layanan normal,673,0.052691557,0.06092124814264487
+3b. Kirim survei kepuasan otomatis,4,0.22628665,0.0
